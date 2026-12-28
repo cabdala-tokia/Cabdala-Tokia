@@ -1,7 +1,7 @@
 
-# Hi, I'm Tokio 👋
+# Hi, I'm Abdala 👋
 
-### Software Engineering Graduate | Full-Stack Developer
+### Software Engineering  | Full-Stack Developer
 
 I build web applications and software solutions using modern
 frontend and backend technologies. I enjoy learning how systems
@@ -13,7 +13,7 @@ work, solving practical problems, and improving my development skills.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cabdalatokio-droid)
 [![Portfolio](https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/cabdala-tokio-147a14331/))
 
 ---
 
@@ -62,9 +62,11 @@ Explore my repositories for more projects and source code.
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cabdalatokio-droid&show_icons=true&theme=transparent)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cabdalatokio-droid&layout=compact&theme=transparent)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=cabdalatokio-droid&show_icons=true&theme=transparent)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=cabdalatokio-droid&layout=compact&theme=transparent)
+
 
 ---
 
