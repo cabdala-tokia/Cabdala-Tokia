@@ -63,9 +63,9 @@ Explore my repositories for more projects and source code.
 ### 📊 GitHub Statistics
 
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=cabdalatokio-droid&show_icons=true&theme=transparent)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=cabdala-tokia&show_icons=true&theme=transparent)
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=cabdalatokio-droid&layout=compact&theme=transparent)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=cabdala-tokia&layout=compact&theme=transparent)
 
 
 ---
