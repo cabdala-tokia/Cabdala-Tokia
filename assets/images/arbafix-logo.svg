@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="arbafix-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0077FF"/>
+      <stop offset="100%" stop-color="#0052CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#arbafix-grad)"/>
+  <!-- House Roof representing local home & property services -->
+  <path d="M14 29L32 14L50 29" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Wrench / Repair Tool integrated inside the home -->
+  <path d="M37.5 28.5a5.5 5.5 0 0 0-7.2 7.2l-6.8 6.8a2.2 2.2 0 1 0 3.1 3.1l6.8-6.8a5.5 5.5 0 0 0 7.2-7.2l-3.1 3.1-2.6-2.6 2.6-3.6z" fill="#FFFFFF"/>
+  <!-- Accent Spark / Task-Done Badge -->
+  <circle cx="48" cy="46" r="6" fill="#FE6E00"/>
+  <path d="M45.5 46l1.7 1.7 3.3-3.4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
